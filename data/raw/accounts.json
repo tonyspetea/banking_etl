@@ -1,0 +1,2802 @@
+[
+  {
+    "account_id": "ACC00001",
+    "customer_id": "CUST00117",
+    "account_type": "Current",
+    "balance": 356952.67,
+    "opened_date": "2026-06-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00002",
+    "customer_id": "CUST00126",
+    "account_type": "Fixed Deposit",
+    "balance": 431139.88,
+    "opened_date": "2021-10-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00003",
+    "customer_id": "CUST00058",
+    "account_type": "Current",
+    "balance": 169225.78,
+    "opened_date": "2024-07-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00004",
+    "customer_id": "CUST00004",
+    "account_type": "Fixed Deposit",
+    "balance": 118139.2,
+    "opened_date": "2023-05-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00005",
+    "customer_id": "CUST00044",
+    "account_type": "Current",
+    "balance": 50165.01,
+    "opened_date": "2023-05-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00006",
+    "customer_id": "CUST09864",
+    "account_type": "Loan",
+    "balance": 220045.15,
+    "opened_date": "2025-02-17",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00007",
+    "customer_id": "CUST00092",
+    "account_type": "Savings",
+    "balance": 262446.32,
+    "opened_date": "2023-01-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00008",
+    "customer_id": "CUST00173",
+    "account_type": "Current",
+    "balance": 258337.49,
+    "opened_date": "2025-06-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00009",
+    "customer_id": "CUST00072",
+    "account_type": "Loan",
+    "balance": 183885.48,
+    "opened_date": "2023-11-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00010",
+    "customer_id": "CUST00054",
+    "account_type": "Savings",
+    "balance": 155750.52,
+    "opened_date": "2025-06-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00011",
+    "customer_id": "CUST00124",
+    "account_type": "Savings",
+    "balance": 376296.12,
+    "opened_date": "2025-01-20",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00012",
+    "customer_id": "CUST00166",
+    "account_type": "Savings",
+    "balance": 99306.21,
+    "opened_date": "2025-06-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00013",
+    "customer_id": "CUST00114",
+    "account_type": "Fixed Deposit",
+    "balance": 409585.83,
+    "opened_date": "2022-12-22",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00014",
+    "customer_id": "CUST00155",
+    "account_type": "Savings",
+    "balance": 291431.38,
+    "opened_date": "2022-05-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00015",
+    "customer_id": "CUST00116",
+    "account_type": "Savings",
+    "balance": 436867.8,
+    "opened_date": "2024-09-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00016",
+    "customer_id": "CUST00164",
+    "account_type": "Loan",
+    "balance": 178644.53,
+    "opened_date": "2026-09-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00017",
+    "customer_id": "CUST00068",
+    "account_type": "Fixed Deposit",
+    "balance": 287295.04,
+    "opened_date": "2022-04-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00018",
+    "customer_id": "CUST00195",
+    "account_type": "Fixed Deposit",
+    "balance": 362842.05,
+    "opened_date": "2026-03-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00019",
+    "customer_id": "CUST00077",
+    "account_type": "Savings",
+    "balance": 216060.0,
+    "opened_date": "2023-10-03",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00020",
+    "customer_id": "CUST00157",
+    "account_type": "Current",
+    "balance": 379215.42,
+    "opened_date": "2022-11-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00021",
+    "customer_id": "CUST00054",
+    "account_type": "Loan",
+    "balance": 291187.86,
+    "opened_date": "2025-09-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00022",
+    "customer_id": "CUST00116",
+    "account_type": "Current",
+    "balance": 300749.84,
+    "opened_date": "2021-11-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00023",
+    "customer_id": "CUST00038",
+    "account_type": "Current",
+    "balance": 52319.85,
+    "opened_date": "2021-12-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00024",
+    "customer_id": "CUST00144",
+    "account_type": "Current",
+    "balance": 355364.12,
+    "opened_date": "2022-03-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00025",
+    "customer_id": "CUST00023",
+    "account_type": "Loan",
+    "balance": 460891.15,
+    "opened_date": "2023-12-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00026",
+    "customer_id": "CUST00165",
+    "account_type": "Current",
+    "balance": 113396.91,
+    "opened_date": "2025-02-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00027",
+    "customer_id": "CUST00097",
+    "account_type": "Loan",
+    "balance": 34579.39,
+    "opened_date": "2025-03-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00028",
+    "customer_id": "CUST00190",
+    "account_type": "Current",
+    "balance": 291580.67,
+    "opened_date": "2025-04-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00029",
+    "customer_id": "CUST00007",
+    "account_type": "Current",
+    "balance": 150015.57,
+    "opened_date": "2022-07-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00030",
+    "customer_id": "CUST00121",
+    "account_type": "Fixed Deposit",
+    "balance": 88425.32,
+    "opened_date": "2024-05-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00031",
+    "customer_id": "CUST00191",
+    "account_type": "Loan",
+    "balance": 272430.2,
+    "opened_date": "2024-07-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00032",
+    "customer_id": "CUST00161",
+    "account_type": "Savings",
+    "balance": 212404.92,
+    "opened_date": "2021-12-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00033",
+    "customer_id": "CUST09165",
+    "account_type": "Current",
+    "balance": 38553.59,
+    "opened_date": "2022-04-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00034",
+    "customer_id": "CUST00104",
+    "account_type": "Savings",
+    "balance": 322800.66,
+    "opened_date": "2022-09-12",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00035",
+    "customer_id": "CUST00026",
+    "account_type": "Loan",
+    "balance": 418904.79,
+    "opened_date": "2022-02-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00036",
+    "customer_id": "CUST00099",
+    "account_type": "Savings",
+    "balance": 352646.18,
+    "opened_date": "2025-07-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00037",
+    "customer_id": "CUST00144",
+    "account_type": "Fixed Deposit",
+    "balance": 405449.57,
+    "opened_date": "2025-11-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00038",
+    "customer_id": "CUST00189",
+    "account_type": "Current",
+    "balance": 268053.67,
+    "opened_date": "2025-09-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00039",
+    "customer_id": "CUST00164",
+    "account_type": "Current",
+    "balance": 385348.2,
+    "opened_date": "2022-10-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00040",
+    "customer_id": "CUST00039",
+    "account_type": "Loan",
+    "balance": 484625.29,
+    "opened_date": "2023-11-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00041",
+    "customer_id": "CUST00148",
+    "account_type": "Fixed Deposit",
+    "balance": 353569.38,
+    "opened_date": "2022-01-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00042",
+    "customer_id": "CUST00143",
+    "account_type": "Fixed Deposit",
+    "balance": 188618.08,
+    "opened_date": "2021-11-16",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00043",
+    "customer_id": "CUST00154",
+    "account_type": "Fixed Deposit",
+    "balance": 206990.08,
+    "opened_date": "2023-12-11",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00044",
+    "customer_id": "CUST00001",
+    "account_type": "Loan",
+    "balance": 373328.08,
+    "opened_date": "2026-09-09",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00045",
+    "customer_id": "CUST00072",
+    "account_type": "Savings",
+    "balance": 67300.2,
+    "opened_date": "2023-09-19",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00046",
+    "customer_id": "CUST00033",
+    "account_type": "Current",
+    "balance": 134405.57,
+    "opened_date": "2026-05-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00047",
+    "customer_id": "CUST00011",
+    "account_type": "Current",
+    "balance": 362626.49,
+    "opened_date": "2026-05-28",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00048",
+    "customer_id": "CUST00142",
+    "account_type": "Fixed Deposit",
+    "balance": 244162.25,
+    "opened_date": "2022-04-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00049",
+    "customer_id": "CUST00005",
+    "account_type": "Fixed Deposit",
+    "balance": 307172.67,
+    "opened_date": "2026-06-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00050",
+    "customer_id": "CUST00163",
+    "account_type": "Fixed Deposit",
+    "balance": 60236.78,
+    "opened_date": "2024-01-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00051",
+    "customer_id": "CUST00158",
+    "account_type": "Current",
+    "balance": 388454.35,
+    "opened_date": "2026-08-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00052",
+    "customer_id": "CUST00118",
+    "account_type": "Fixed Deposit",
+    "balance": 453992.03,
+    "opened_date": "2021-09-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00053",
+    "customer_id": "CUST00079",
+    "account_type": "Fixed Deposit",
+    "balance": 406796.7,
+    "opened_date": "2024-05-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00054",
+    "customer_id": "CUST00099",
+    "account_type": "Current",
+    "balance": 189867.06,
+    "opened_date": "2023-10-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00055",
+    "customer_id": "CUST00150",
+    "account_type": "Loan",
+    "balance": 367558.55,
+    "opened_date": "2022-04-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00056",
+    "customer_id": "CUST00157",
+    "account_type": "Loan",
+    "balance": 291365.65,
+    "opened_date": "2024-05-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00057",
+    "customer_id": "CUST00047",
+    "account_type": "Fixed Deposit",
+    "balance": 187876.99,
+    "opened_date": "2023-03-04",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00058",
+    "customer_id": "CUST00024",
+    "account_type": "Savings",
+    "balance": 13260.27,
+    "opened_date": "2022-01-25",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00059",
+    "customer_id": "CUST00141",
+    "account_type": "Current",
+    "balance": 371501.26,
+    "opened_date": "2023-11-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00060",
+    "customer_id": "CUST00017",
+    "account_type": "Current",
+    "balance": 415888.57,
+    "opened_date": "2025-12-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00061",
+    "customer_id": "CUST00070",
+    "account_type": "Loan",
+    "balance": 437514.92,
+    "opened_date": "2022-01-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00062",
+    "customer_id": "CUST00037",
+    "account_type": "Current",
+    "balance": 286374.19,
+    "opened_date": "2024-03-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00063",
+    "customer_id": "CUST00194",
+    "account_type": "Current",
+    "balance": 33145.73,
+    "opened_date": "2025-12-07",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00064",
+    "customer_id": "CUST00071",
+    "account_type": "Savings",
+    "balance": 186958.3,
+    "opened_date": "2025-01-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00065",
+    "customer_id": "CUST00149",
+    "account_type": "Current",
+    "balance": 178863.3,
+    "opened_date": "2026-03-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00066",
+    "customer_id": "CUST00179",
+    "account_type": "Fixed Deposit",
+    "balance": 263038.97,
+    "opened_date": "2025-11-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00067",
+    "customer_id": "CUST00082",
+    "account_type": "Current",
+    "balance": 437436.8,
+    "opened_date": "2023-08-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00068",
+    "customer_id": "CUST00004",
+    "account_type": "Loan",
+    "balance": 122005.72,
+    "opened_date": "2022-04-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00069",
+    "customer_id": "CUST00112",
+    "account_type": "Current",
+    "balance": 25978.59,
+    "opened_date": "2023-05-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00070",
+    "customer_id": "CUST00096",
+    "account_type": "Savings",
+    "balance": 50042.65,
+    "opened_date": "2025-08-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00071",
+    "customer_id": "CUST00123",
+    "account_type": "Savings",
+    "balance": 156078.72,
+    "opened_date": "2025-06-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00072",
+    "customer_id": "CUST00084",
+    "account_type": "Savings",
+    "balance": 125160.3,
+    "opened_date": "2022-09-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00073",
+    "customer_id": "CUST00137",
+    "account_type": "Savings",
+    "balance": 472649.75,
+    "opened_date": "2025-03-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00074",
+    "customer_id": "CUST00141",
+    "account_type": "Fixed Deposit",
+    "balance": 48749.17,
+    "opened_date": "2024-12-16",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00075",
+    "customer_id": "CUST00104",
+    "account_type": "Loan",
+    "balance": 211680.02,
+    "opened_date": "2026-06-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00076",
+    "customer_id": "CUST00195",
+    "account_type": "Savings",
+    "balance": 203332.42,
+    "opened_date": "2024-03-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00077",
+    "customer_id": "CUST00001",
+    "account_type": "Fixed Deposit",
+    "balance": 411001.87,
+    "opened_date": "2022-07-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00078",
+    "customer_id": "CUST00063",
+    "account_type": "Savings",
+    "balance": 186206.63,
+    "opened_date": "2025-03-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00079",
+    "customer_id": "CUST00181",
+    "account_type": "Savings",
+    "balance": 202181.76,
+    "opened_date": "2024-12-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00080",
+    "customer_id": "CUST00050",
+    "account_type": "Fixed Deposit",
+    "balance": 437151.94,
+    "opened_date": "2022-07-22",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00081",
+    "customer_id": "CUST00177",
+    "account_type": "Savings",
+    "balance": 337672.53,
+    "opened_date": "2022-12-21",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00082",
+    "customer_id": "CUST00036",
+    "account_type": "Savings",
+    "balance": 48009.23,
+    "opened_date": "2023-07-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00083",
+    "customer_id": "CUST00007",
+    "account_type": "Fixed Deposit",
+    "balance": 18430.42,
+    "opened_date": "2025-10-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00084",
+    "customer_id": "CUST00066",
+    "account_type": "Current",
+    "balance": 9644.75,
+    "opened_date": "2024-02-23",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00085",
+    "customer_id": "CUST00103",
+    "account_type": "Current",
+    "balance": 102982.75,
+    "opened_date": "2022-02-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00086",
+    "customer_id": "CUST00037",
+    "account_type": "Current",
+    "balance": 139009.89,
+    "opened_date": "2025-10-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00087",
+    "customer_id": "CUST00082",
+    "account_type": "Current",
+    "balance": 92176.19,
+    "opened_date": "2025-10-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00088",
+    "customer_id": "CUST00096",
+    "account_type": "Savings",
+    "balance": 47893.33,
+    "opened_date": "2026-07-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00089",
+    "customer_id": "CUST00158",
+    "account_type": "Savings",
+    "balance": 57024.51,
+    "opened_date": "2023-12-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00090",
+    "customer_id": "CUST00137",
+    "account_type": "Current",
+    "balance": 287980.45,
+    "opened_date": "2023-10-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00091",
+    "customer_id": "CUST00165",
+    "account_type": "Current",
+    "balance": 258559.87,
+    "opened_date": "2023-09-10",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00092",
+    "customer_id": "CUST00030",
+    "account_type": "Current",
+    "balance": 121704.16,
+    "opened_date": "2023-03-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00093",
+    "customer_id": "CUST00086",
+    "account_type": "Fixed Deposit",
+    "balance": 339669.53,
+    "opened_date": "2024-06-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00094",
+    "customer_id": "CUST00056",
+    "account_type": "Fixed Deposit",
+    "balance": 149270.68,
+    "opened_date": "2025-06-04",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00095",
+    "customer_id": "CUST00157",
+    "account_type": "Savings",
+    "balance": 86714.0,
+    "opened_date": "2023-04-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00096",
+    "customer_id": "CUST00111",
+    "account_type": "Loan",
+    "balance": 87016.43,
+    "opened_date": "2023-07-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00097",
+    "customer_id": "CUST00150",
+    "account_type": "Current",
+    "balance": 218688.98,
+    "opened_date": "2026-02-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00098",
+    "customer_id": "CUST00172",
+    "account_type": "Current",
+    "balance": 138436.28,
+    "opened_date": "2024-03-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00099",
+    "customer_id": "CUST00164",
+    "account_type": "Current",
+    "balance": 310953.05,
+    "opened_date": "2026-08-31",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00100",
+    "customer_id": "CUST00092",
+    "account_type": "Savings",
+    "balance": 167370.71,
+    "opened_date": "2026-07-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00101",
+    "customer_id": "CUST00099",
+    "account_type": "Fixed Deposit",
+    "balance": 185526.06,
+    "opened_date": "2022-09-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00102",
+    "customer_id": "CUST00017",
+    "account_type": "Fixed Deposit",
+    "balance": 480224.55,
+    "opened_date": "2025-07-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00103",
+    "customer_id": "CUST00064",
+    "account_type": "Savings",
+    "balance": 309832.3,
+    "opened_date": "2021-10-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00104",
+    "customer_id": "CUST00077",
+    "account_type": "Fixed Deposit",
+    "balance": 391399.86,
+    "opened_date": "2022-04-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00105",
+    "customer_id": "CUST00064",
+    "account_type": "Loan",
+    "balance": 79711.05,
+    "opened_date": "2023-12-15",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00106",
+    "customer_id": "CUST00200",
+    "account_type": "Loan",
+    "balance": 461909.59,
+    "opened_date": "2023-02-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00107",
+    "customer_id": "CUST00185",
+    "account_type": "Current",
+    "balance": 169098.13,
+    "opened_date": "2025-05-16",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00108",
+    "customer_id": "CUST00179",
+    "account_type": "Fixed Deposit",
+    "balance": 63728.18,
+    "opened_date": "2022-11-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00109",
+    "customer_id": "CUST00197",
+    "account_type": "Loan",
+    "balance": 373994.04,
+    "opened_date": "2021-12-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00110",
+    "customer_id": "CUST00052",
+    "account_type": "Fixed Deposit",
+    "balance": 246977.69,
+    "opened_date": "2023-07-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00111",
+    "customer_id": "CUST00077",
+    "account_type": "Fixed Deposit",
+    "balance": 40989.93,
+    "opened_date": "2025-09-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00112",
+    "customer_id": "CUST00166",
+    "account_type": "Fixed Deposit",
+    "balance": 475455.97,
+    "opened_date": "2022-02-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00113",
+    "customer_id": "CUST00141",
+    "account_type": "Loan",
+    "balance": 135799.58,
+    "opened_date": "2026-02-03",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00114",
+    "customer_id": "CUST00074",
+    "account_type": "Loan",
+    "balance": 250155.62,
+    "opened_date": "2025-08-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00115",
+    "customer_id": "CUST00172",
+    "account_type": "Fixed Deposit",
+    "balance": 392417.65,
+    "opened_date": "2026-04-22",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00116",
+    "customer_id": "CUST00138",
+    "account_type": "Fixed Deposit",
+    "balance": 295159.83,
+    "opened_date": "2023-03-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00117",
+    "customer_id": "CUST00156",
+    "account_type": "Savings",
+    "balance": 207698.75,
+    "opened_date": "2022-08-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00118",
+    "customer_id": "CUST00058",
+    "account_type": "Savings",
+    "balance": 50842.9,
+    "opened_date": "2022-06-19",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00119",
+    "customer_id": "CUST00132",
+    "account_type": "Fixed Deposit",
+    "balance": 44283.41,
+    "opened_date": "2025-03-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00120",
+    "customer_id": "CUST00128",
+    "account_type": "Fixed Deposit",
+    "balance": 65486.28,
+    "opened_date": "2022-03-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00121",
+    "customer_id": "CUST00177",
+    "account_type": "Savings",
+    "balance": 471498.13,
+    "opened_date": "2023-01-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00122",
+    "customer_id": "CUST00158",
+    "account_type": "Fixed Deposit",
+    "balance": 479467.03,
+    "opened_date": "2021-12-10",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00123",
+    "customer_id": "CUST00005",
+    "account_type": "Current",
+    "balance": 193360.09,
+    "opened_date": "2023-12-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00124",
+    "customer_id": "CUST00054",
+    "account_type": "Savings",
+    "balance": 489524.96,
+    "opened_date": "2022-07-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00125",
+    "customer_id": "CUST00051",
+    "account_type": "Loan",
+    "balance": 391520.31,
+    "opened_date": "2026-05-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00126",
+    "customer_id": "CUST00048",
+    "account_type": "Loan",
+    "balance": 419180.48,
+    "opened_date": "2022-06-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00127",
+    "customer_id": "CUST00163",
+    "account_type": "Loan",
+    "balance": 172301.89,
+    "opened_date": "2023-09-16",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00128",
+    "customer_id": "CUST00049",
+    "account_type": "Fixed Deposit",
+    "balance": 69433.44,
+    "opened_date": "2024-11-06",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00129",
+    "customer_id": "CUST00151",
+    "account_type": "Loan",
+    "balance": 5772.95,
+    "opened_date": "2026-07-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00130",
+    "customer_id": "CUST00147",
+    "account_type": "Savings",
+    "balance": 496738.58,
+    "opened_date": "2026-01-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00131",
+    "customer_id": "CUST00165",
+    "account_type": "Fixed Deposit",
+    "balance": 359330.78,
+    "opened_date": "2025-12-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00132",
+    "customer_id": "CUST00023",
+    "account_type": "Fixed Deposit",
+    "balance": 494788.28,
+    "opened_date": "2026-09-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00133",
+    "customer_id": "CUST00175",
+    "account_type": "Current",
+    "balance": 109303.56,
+    "opened_date": "2025-07-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00134",
+    "customer_id": "CUST09978",
+    "account_type": "Fixed Deposit",
+    "balance": 53807.34,
+    "opened_date": "2022-12-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00135",
+    "customer_id": "CUST00198",
+    "account_type": "Savings",
+    "balance": 200735.92,
+    "opened_date": "2022-08-29",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00136",
+    "customer_id": "CUST00146",
+    "account_type": "Savings",
+    "balance": 380733.16,
+    "opened_date": "2022-06-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00137",
+    "customer_id": "CUST00058",
+    "account_type": "Loan",
+    "balance": 107800.54,
+    "opened_date": "2025-06-27",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00138",
+    "customer_id": "CUST00108",
+    "account_type": "Current",
+    "balance": 478503.03,
+    "opened_date": "2021-11-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00139",
+    "customer_id": "CUST00026",
+    "account_type": "Loan",
+    "balance": 44396.59,
+    "opened_date": "2026-04-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00140",
+    "customer_id": "CUST00019",
+    "account_type": "Fixed Deposit",
+    "balance": 300287.67,
+    "opened_date": "2025-12-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00141",
+    "customer_id": "CUST00065",
+    "account_type": "Savings",
+    "balance": 51954.37,
+    "opened_date": "2026-09-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00142",
+    "customer_id": "CUST00073",
+    "account_type": "Savings",
+    "balance": 385852.36,
+    "opened_date": "2024-03-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00143",
+    "customer_id": "CUST00080",
+    "account_type": "Current",
+    "balance": 446826.66,
+    "opened_date": "2026-01-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00144",
+    "customer_id": "CUST00136",
+    "account_type": "Fixed Deposit",
+    "balance": 426622.58,
+    "opened_date": "2021-12-19",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00145",
+    "customer_id": "CUST00104",
+    "account_type": "Savings",
+    "balance": 374020.07,
+    "opened_date": "2022-04-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00146",
+    "customer_id": "CUST00159",
+    "account_type": "Current",
+    "balance": 146059.84,
+    "opened_date": "2026-05-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00147",
+    "customer_id": "CUST00198",
+    "account_type": "Loan",
+    "balance": 151251.47,
+    "opened_date": "2025-02-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00148",
+    "customer_id": "CUST00040",
+    "account_type": "Current",
+    "balance": 159693.82,
+    "opened_date": "2023-12-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00149",
+    "customer_id": "CUST00016",
+    "account_type": "Savings",
+    "balance": 242883.17,
+    "opened_date": "2024-04-17",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00150",
+    "customer_id": "CUST00152",
+    "account_type": "Fixed Deposit",
+    "balance": 29474.46,
+    "opened_date": "2026-04-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00151",
+    "customer_id": "CUST00124",
+    "account_type": "Savings",
+    "balance": 395378.77,
+    "opened_date": "2022-11-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00152",
+    "customer_id": "CUST00035",
+    "account_type": "Savings",
+    "balance": 291525.09,
+    "opened_date": "2023-01-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00153",
+    "customer_id": "CUST00005",
+    "account_type": "Loan",
+    "balance": 453115.49,
+    "opened_date": "2022-09-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00154",
+    "customer_id": "CUST00002",
+    "account_type": "Savings",
+    "balance": 144735.16,
+    "opened_date": "2025-07-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00155",
+    "customer_id": "CUST00137",
+    "account_type": "Loan",
+    "balance": 158625.18,
+    "opened_date": "2024-09-26",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00156",
+    "customer_id": "CUST00179",
+    "account_type": "Current",
+    "balance": 484879.43,
+    "opened_date": "2026-02-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00157",
+    "customer_id": "CUST00131",
+    "account_type": "Fixed Deposit",
+    "balance": 147352.56,
+    "opened_date": "2026-01-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00158",
+    "customer_id": "CUST00155",
+    "account_type": "Savings",
+    "balance": 18850.86,
+    "opened_date": "2023-09-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00159",
+    "customer_id": "CUST00078",
+    "account_type": "Savings",
+    "balance": 328844.9,
+    "opened_date": "2026-07-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00160",
+    "customer_id": "CUST00148",
+    "account_type": "Current",
+    "balance": 124826.85,
+    "opened_date": "2025-06-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00161",
+    "customer_id": "CUST00090",
+    "account_type": "Savings",
+    "balance": 38159.96,
+    "opened_date": "2026-01-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00162",
+    "customer_id": "CUST00086",
+    "account_type": "Savings",
+    "balance": 205541.22,
+    "opened_date": "2024-11-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00163",
+    "customer_id": "CUST00170",
+    "account_type": "Savings",
+    "balance": 203319.32,
+    "opened_date": "2025-06-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00164",
+    "customer_id": "CUST00089",
+    "account_type": "Loan",
+    "balance": 87832.63,
+    "opened_date": "2021-10-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00165",
+    "customer_id": "CUST00190",
+    "account_type": "Savings",
+    "balance": 1108.1,
+    "opened_date": "2026-04-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00166",
+    "customer_id": "CUST00073",
+    "account_type": "Savings",
+    "balance": 467125.19,
+    "opened_date": "2023-03-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00167",
+    "customer_id": "CUST00139",
+    "account_type": "Loan",
+    "balance": 260346.15,
+    "opened_date": "2022-03-26",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00168",
+    "customer_id": "CUST00092",
+    "account_type": "Loan",
+    "balance": 253391.12,
+    "opened_date": "2021-12-04",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00169",
+    "customer_id": "CUST00154",
+    "account_type": "Savings",
+    "balance": 15409.69,
+    "opened_date": "2023-12-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00170",
+    "customer_id": "CUST00161",
+    "account_type": "Loan",
+    "balance": 216399.68,
+    "opened_date": "2026-04-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00171",
+    "customer_id": "CUST00170",
+    "account_type": "Current",
+    "balance": 182873.6,
+    "opened_date": "2022-02-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00172",
+    "customer_id": "CUST00076",
+    "account_type": "Current",
+    "balance": 224182.59,
+    "opened_date": "2025-04-09",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00173",
+    "customer_id": "CUST00117",
+    "account_type": "Fixed Deposit",
+    "balance": 66721.19,
+    "opened_date": "2025-09-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00174",
+    "customer_id": "CUST00104",
+    "account_type": "Loan",
+    "balance": 191452.52,
+    "opened_date": "2024-06-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00175",
+    "customer_id": "CUST00006",
+    "account_type": "Savings",
+    "balance": 147100.73,
+    "opened_date": "2025-09-25",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00176",
+    "customer_id": "CUST00071",
+    "account_type": "Current",
+    "balance": 2646.31,
+    "opened_date": "2022-07-04",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00177",
+    "customer_id": "CUST00131",
+    "account_type": "Fixed Deposit",
+    "balance": 430586.84,
+    "opened_date": "2023-03-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00178",
+    "customer_id": "CUST00180",
+    "account_type": "Savings",
+    "balance": 438486.7,
+    "opened_date": "2023-04-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00179",
+    "customer_id": "CUST00164",
+    "account_type": "Fixed Deposit",
+    "balance": 204648.12,
+    "opened_date": "2024-12-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00180",
+    "customer_id": "CUST00173",
+    "account_type": "Savings",
+    "balance": 242982.15,
+    "opened_date": "2026-07-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00181",
+    "customer_id": "CUST00002",
+    "account_type": "Current",
+    "balance": 96167.77,
+    "opened_date": "2022-06-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00182",
+    "customer_id": "CUST00032",
+    "account_type": "Current",
+    "balance": 70089.49,
+    "opened_date": "2024-04-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00183",
+    "customer_id": "CUST00038",
+    "account_type": "Current",
+    "balance": 142025.86,
+    "opened_date": "2025-02-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00184",
+    "customer_id": "CUST00121",
+    "account_type": "Current",
+    "balance": 263051.82,
+    "opened_date": "2022-06-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00185",
+    "customer_id": "CUST00156",
+    "account_type": "Loan",
+    "balance": 16071.7,
+    "opened_date": "2022-06-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00186",
+    "customer_id": "CUST00010",
+    "account_type": "Loan",
+    "balance": 226240.33,
+    "opened_date": "2023-01-19",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00187",
+    "customer_id": "CUST00059",
+    "account_type": "Savings",
+    "balance": 352295.07,
+    "opened_date": "2026-01-20",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00188",
+    "customer_id": "CUST00089",
+    "account_type": "Loan",
+    "balance": 97200.53,
+    "opened_date": "2025-12-16",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00189",
+    "customer_id": "CUST00114",
+    "account_type": "Current",
+    "balance": 383095.12,
+    "opened_date": "2024-01-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00190",
+    "customer_id": "CUST00034",
+    "account_type": "Savings",
+    "balance": 395793.68,
+    "opened_date": "2023-02-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00191",
+    "customer_id": "CUST00031",
+    "account_type": "Loan",
+    "balance": 478255.61,
+    "opened_date": "2025-04-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00192",
+    "customer_id": "CUST00011",
+    "account_type": "Fixed Deposit",
+    "balance": 262143.01,
+    "opened_date": "2026-06-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00193",
+    "customer_id": "CUST09074",
+    "account_type": "Savings",
+    "balance": 447487.98,
+    "opened_date": "2026-01-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00194",
+    "customer_id": "CUST00074",
+    "account_type": "Loan",
+    "balance": 121368.14,
+    "opened_date": "2022-12-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00195",
+    "customer_id": "CUST00086",
+    "account_type": "Current",
+    "balance": 393343.0,
+    "opened_date": "2025-08-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00196",
+    "customer_id": "CUST00025",
+    "account_type": "Loan",
+    "balance": 144026.81,
+    "opened_date": "2025-01-16",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00197",
+    "customer_id": "CUST00117",
+    "account_type": "Current",
+    "balance": 275346.28,
+    "opened_date": "2026-08-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00198",
+    "customer_id": "CUST00165",
+    "account_type": "Current",
+    "balance": 11384.15,
+    "opened_date": "2025-10-07",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00199",
+    "customer_id": "CUST00089",
+    "account_type": "Savings",
+    "balance": 336876.92,
+    "opened_date": "2022-02-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00200",
+    "customer_id": "CUST00143",
+    "account_type": "Savings",
+    "balance": 333850.43,
+    "opened_date": "2023-12-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00201",
+    "customer_id": "CUST00170",
+    "account_type": "Fixed Deposit",
+    "balance": 125365.45,
+    "opened_date": "2022-01-28",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00202",
+    "customer_id": "CUST00062",
+    "account_type": "Fixed Deposit",
+    "balance": 298171.03,
+    "opened_date": "2024-09-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00203",
+    "customer_id": "CUST00085",
+    "account_type": "Loan",
+    "balance": 457491.79,
+    "opened_date": "2023-08-29",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00204",
+    "customer_id": "CUST00152",
+    "account_type": "Savings",
+    "balance": 272411.16,
+    "opened_date": "2022-09-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00205",
+    "customer_id": "CUST00148",
+    "account_type": "Savings",
+    "balance": 417074.38,
+    "opened_date": "2023-11-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00206",
+    "customer_id": "CUST00111",
+    "account_type": "Savings",
+    "balance": 344766.28,
+    "opened_date": "2022-06-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00207",
+    "customer_id": "CUST00040",
+    "account_type": "Fixed Deposit",
+    "balance": 7484.86,
+    "opened_date": "2026-08-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00208",
+    "customer_id": "CUST00013",
+    "account_type": "Fixed Deposit",
+    "balance": 229902.9,
+    "opened_date": "2025-04-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00209",
+    "customer_id": "CUST00194",
+    "account_type": "Fixed Deposit",
+    "balance": 446850.58,
+    "opened_date": "2022-08-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00210",
+    "customer_id": "CUST00082",
+    "account_type": "Fixed Deposit",
+    "balance": 46707.39,
+    "opened_date": "2024-09-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00211",
+    "customer_id": "CUST00170",
+    "account_type": "Loan",
+    "balance": 293914.17,
+    "opened_date": "2025-05-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00212",
+    "customer_id": "CUST00036",
+    "account_type": "Savings",
+    "balance": 256062.93,
+    "opened_date": "2022-01-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00213",
+    "customer_id": "CUST00186",
+    "account_type": "Current",
+    "balance": 320109.85,
+    "opened_date": "2025-11-29",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00214",
+    "customer_id": "CUST00076",
+    "account_type": "Fixed Deposit",
+    "balance": 386958.61,
+    "opened_date": "2026-05-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00215",
+    "customer_id": "CUST00047",
+    "account_type": "Savings",
+    "balance": 265798.73,
+    "opened_date": "2023-10-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00216",
+    "customer_id": "CUST00062",
+    "account_type": "Loan",
+    "balance": 87137.04,
+    "opened_date": "2023-03-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00217",
+    "customer_id": "CUST00002",
+    "account_type": "Loan",
+    "balance": 40100.25,
+    "opened_date": "2025-11-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00218",
+    "customer_id": "CUST00079",
+    "account_type": "Loan",
+    "balance": 171069.8,
+    "opened_date": "2024-02-15",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00219",
+    "customer_id": "CUST00102",
+    "account_type": "Loan",
+    "balance": 267335.14,
+    "opened_date": "2026-05-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00220",
+    "customer_id": "CUST00073",
+    "account_type": "Savings",
+    "balance": 192147.94,
+    "opened_date": "2026-06-16",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00221",
+    "customer_id": "CUST00145",
+    "account_type": "Savings",
+    "balance": 81159.55,
+    "opened_date": "2023-08-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00222",
+    "customer_id": "CUST00116",
+    "account_type": "Current",
+    "balance": 110889.46,
+    "opened_date": "2024-07-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00223",
+    "customer_id": "CUST00087",
+    "account_type": "Loan",
+    "balance": 179482.28,
+    "opened_date": "2024-12-01",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00224",
+    "customer_id": "CUST00022",
+    "account_type": "Current",
+    "balance": 262727.83,
+    "opened_date": "2024-09-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00225",
+    "customer_id": "CUST09848",
+    "account_type": "Current",
+    "balance": 302589.92,
+    "opened_date": "2022-08-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00226",
+    "customer_id": "CUST00177",
+    "account_type": "Savings",
+    "balance": 221366.67,
+    "opened_date": "2025-08-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00227",
+    "customer_id": "CUST00076",
+    "account_type": "Current",
+    "balance": 414627.23,
+    "opened_date": "2026-08-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00228",
+    "customer_id": "CUST00023",
+    "account_type": "Current",
+    "balance": 452595.75,
+    "opened_date": "2025-02-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00229",
+    "customer_id": "CUST00062",
+    "account_type": "Fixed Deposit",
+    "balance": 191286.62,
+    "opened_date": "2023-04-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00230",
+    "customer_id": "CUST00002",
+    "account_type": "Current",
+    "balance": 409721.42,
+    "opened_date": "2024-03-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00231",
+    "customer_id": "CUST00056",
+    "account_type": "Current",
+    "balance": 293226.08,
+    "opened_date": "2022-02-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00232",
+    "customer_id": "CUST00078",
+    "account_type": "Loan",
+    "balance": 3894.21,
+    "opened_date": "2025-04-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00233",
+    "customer_id": "CUST00108",
+    "account_type": "Savings",
+    "balance": 53210.83,
+    "opened_date": "2024-02-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00234",
+    "customer_id": "CUST00063",
+    "account_type": "Current",
+    "balance": 244755.57,
+    "opened_date": "2024-11-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00235",
+    "customer_id": "CUST00155",
+    "account_type": "Savings",
+    "balance": 323099.21,
+    "opened_date": "2024-12-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00236",
+    "customer_id": "CUST00149",
+    "account_type": "Fixed Deposit",
+    "balance": 49815.06,
+    "opened_date": "2026-05-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00237",
+    "customer_id": "CUST00088",
+    "account_type": "Loan",
+    "balance": 350036.93,
+    "opened_date": "2023-10-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00238",
+    "customer_id": "CUST00190",
+    "account_type": "Loan",
+    "balance": 1328.44,
+    "opened_date": "2023-12-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00239",
+    "customer_id": "CUST00160",
+    "account_type": "Current",
+    "balance": 113529.56,
+    "opened_date": "2025-05-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00240",
+    "customer_id": "CUST00200",
+    "account_type": "Current",
+    "balance": 68444.54,
+    "opened_date": "2021-12-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00241",
+    "customer_id": "CUST00099",
+    "account_type": "Fixed Deposit",
+    "balance": 232790.05,
+    "opened_date": "2023-12-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00242",
+    "customer_id": "CUST00197",
+    "account_type": "Loan",
+    "balance": 188484.55,
+    "opened_date": "2025-07-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00243",
+    "customer_id": "CUST00074",
+    "account_type": "Fixed Deposit",
+    "balance": 6522.98,
+    "opened_date": "2026-01-22",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00244",
+    "customer_id": "CUST00158",
+    "account_type": "Loan",
+    "balance": 97986.27,
+    "opened_date": "2024-05-13",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00245",
+    "customer_id": "CUST00027",
+    "account_type": "Fixed Deposit",
+    "balance": 487020.07,
+    "opened_date": "2022-12-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00246",
+    "customer_id": "CUST00108",
+    "account_type": "Loan",
+    "balance": 29300.82,
+    "opened_date": "2022-04-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00247",
+    "customer_id": "CUST00121",
+    "account_type": "Fixed Deposit",
+    "balance": 33541.55,
+    "opened_date": "2025-06-26",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00248",
+    "customer_id": "CUST00148",
+    "account_type": "Savings",
+    "balance": 410701.31,
+    "opened_date": "2021-10-22",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00249",
+    "customer_id": "CUST00123",
+    "account_type": "Fixed Deposit",
+    "balance": 331124.21,
+    "opened_date": "2023-01-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00250",
+    "customer_id": "CUST00160",
+    "account_type": "Current",
+    "balance": 123028.65,
+    "opened_date": "2026-06-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00251",
+    "customer_id": "CUST00101",
+    "account_type": "Fixed Deposit",
+    "balance": 12117.8,
+    "opened_date": "2024-08-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00252",
+    "customer_id": "CUST00123",
+    "account_type": "Current",
+    "balance": 167716.29,
+    "opened_date": "2022-07-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00253",
+    "customer_id": "CUST00051",
+    "account_type": "Savings",
+    "balance": 269621.62,
+    "opened_date": "2024-12-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00254",
+    "customer_id": "CUST00019",
+    "account_type": "Fixed Deposit",
+    "balance": 409385.85,
+    "opened_date": "2022-12-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00255",
+    "customer_id": "CUST00073",
+    "account_type": "Loan",
+    "balance": 207101.13,
+    "opened_date": "2023-01-25",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00256",
+    "customer_id": "CUST00022",
+    "account_type": "Current",
+    "balance": 303176.39,
+    "opened_date": "2024-09-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00257",
+    "customer_id": "CUST09764",
+    "account_type": "Current",
+    "balance": 226832.58,
+    "opened_date": "2026-08-22",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00258",
+    "customer_id": "CUST00063",
+    "account_type": "Current",
+    "balance": 436863.36,
+    "opened_date": "2023-10-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00259",
+    "customer_id": "CUST00019",
+    "account_type": "Loan",
+    "balance": 218733.14,
+    "opened_date": "2025-03-02",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00260",
+    "customer_id": "CUST00161",
+    "account_type": "Fixed Deposit",
+    "balance": 190056.71,
+    "opened_date": "2024-01-19",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00261",
+    "customer_id": "CUST00123",
+    "account_type": "Loan",
+    "balance": 51730.42,
+    "opened_date": "2026-04-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00262",
+    "customer_id": "CUST00052",
+    "account_type": "Fixed Deposit",
+    "balance": 206426.0,
+    "opened_date": "2026-05-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00263",
+    "customer_id": "CUST00088",
+    "account_type": "Current",
+    "balance": 20717.94,
+    "opened_date": "2022-10-09",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00264",
+    "customer_id": "CUST00071",
+    "account_type": "Savings",
+    "balance": 407281.11,
+    "opened_date": "2021-09-17",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00265",
+    "customer_id": "CUST00042",
+    "account_type": "Fixed Deposit",
+    "balance": 146489.27,
+    "opened_date": "2025-12-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00266",
+    "customer_id": "CUST00057",
+    "account_type": "Loan",
+    "balance": 31900.47,
+    "opened_date": "2026-08-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00267",
+    "customer_id": "CUST00047",
+    "account_type": "Loan",
+    "balance": 471539.25,
+    "opened_date": "2023-08-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00268",
+    "customer_id": "CUST00064",
+    "account_type": "Loan",
+    "balance": 336353.35,
+    "opened_date": "2023-12-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00269",
+    "customer_id": "CUST00193",
+    "account_type": "Fixed Deposit",
+    "balance": 488716.17,
+    "opened_date": "2026-04-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00270",
+    "customer_id": "CUST00113",
+    "account_type": "Fixed Deposit",
+    "balance": 79955.39,
+    "opened_date": "2025-02-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00271",
+    "customer_id": "CUST00148",
+    "account_type": "Loan",
+    "balance": 415247.44,
+    "opened_date": "2026-03-29",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00272",
+    "customer_id": "CUST00105",
+    "account_type": "Loan",
+    "balance": 3006.2,
+    "opened_date": "2025-12-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00273",
+    "customer_id": "CUST00034",
+    "account_type": "Fixed Deposit",
+    "balance": 163562.82,
+    "opened_date": "2023-08-25",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00274",
+    "customer_id": "CUST00086",
+    "account_type": "Current",
+    "balance": 409229.87,
+    "opened_date": "2022-01-21",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00275",
+    "customer_id": "CUST00108",
+    "account_type": "Fixed Deposit",
+    "balance": 437920.44,
+    "opened_date": "2025-06-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00276",
+    "customer_id": "CUST00046",
+    "account_type": "Current",
+    "balance": 369873.57,
+    "opened_date": "2022-11-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00277",
+    "customer_id": "CUST00158",
+    "account_type": "Current",
+    "balance": 128774.57,
+    "opened_date": "2023-11-28",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00278",
+    "customer_id": "CUST00036",
+    "account_type": "Savings",
+    "balance": 150650.77,
+    "opened_date": "2025-01-25",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00279",
+    "customer_id": "CUST00169",
+    "account_type": "Savings",
+    "balance": 93104.63,
+    "opened_date": "2025-10-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00280",
+    "customer_id": "CUST00075",
+    "account_type": "Fixed Deposit",
+    "balance": 275096.92,
+    "opened_date": "2022-12-30",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00281",
+    "customer_id": "CUST00180",
+    "account_type": "Savings",
+    "balance": 143508.56,
+    "opened_date": "2026-03-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00282",
+    "customer_id": "CUST00127",
+    "account_type": "Fixed Deposit",
+    "balance": 428998.98,
+    "opened_date": "2025-06-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00283",
+    "customer_id": "CUST00030",
+    "account_type": "Loan",
+    "balance": 349087.43,
+    "opened_date": "2026-08-09",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00284",
+    "customer_id": "CUST00007",
+    "account_type": "Current",
+    "balance": 46894.26,
+    "opened_date": "2022-04-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00285",
+    "customer_id": "CUST00175",
+    "account_type": "Current",
+    "balance": 387108.22,
+    "opened_date": "2025-04-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00286",
+    "customer_id": "CUST00166",
+    "account_type": "Current",
+    "balance": 346738.42,
+    "opened_date": "2021-11-23",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00287",
+    "customer_id": "CUST00179",
+    "account_type": "Loan",
+    "balance": 32109.24,
+    "opened_date": "2022-04-01",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00288",
+    "customer_id": "CUST00125",
+    "account_type": "Fixed Deposit",
+    "balance": 5974.18,
+    "opened_date": "2022-06-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00289",
+    "customer_id": "CUST00162",
+    "account_type": "Current",
+    "balance": 424366.31,
+    "opened_date": "2024-04-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00290",
+    "customer_id": "CUST00134",
+    "account_type": "Savings",
+    "balance": 56500.59,
+    "opened_date": "2022-05-03",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00291",
+    "customer_id": "CUST09971",
+    "account_type": "Savings",
+    "balance": 445681.52,
+    "opened_date": "2023-07-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00292",
+    "customer_id": "CUST00133",
+    "account_type": "Loan",
+    "balance": 63337.44,
+    "opened_date": "2022-09-01",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00293",
+    "customer_id": "CUST00198",
+    "account_type": "Current",
+    "balance": 102375.92,
+    "opened_date": "2026-09-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00294",
+    "customer_id": "CUST00109",
+    "account_type": "Fixed Deposit",
+    "balance": 11568.19,
+    "opened_date": "2023-10-27",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00295",
+    "customer_id": "CUST00043",
+    "account_type": "Fixed Deposit",
+    "balance": 249432.79,
+    "opened_date": "2024-10-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00296",
+    "customer_id": "CUST00022",
+    "account_type": "Fixed Deposit",
+    "balance": 4462.66,
+    "opened_date": "2023-02-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00297",
+    "customer_id": "CUST00174",
+    "account_type": "Loan",
+    "balance": 445337.21,
+    "opened_date": "2023-06-13",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00298",
+    "customer_id": "CUST00154",
+    "account_type": "Loan",
+    "balance": 458621.72,
+    "opened_date": "2025-03-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00299",
+    "customer_id": "CUST00184",
+    "account_type": "Savings",
+    "balance": 433556.77,
+    "opened_date": "2022-08-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00300",
+    "customer_id": "CUST00160",
+    "account_type": "Savings",
+    "balance": 454057.58,
+    "opened_date": "2023-09-08",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00301",
+    "customer_id": "CUST09668",
+    "account_type": "Savings",
+    "balance": 38814.89,
+    "opened_date": "2023-07-10",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00302",
+    "customer_id": "CUST00075",
+    "account_type": "Fixed Deposit",
+    "balance": 172555.81,
+    "opened_date": "2025-10-01",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00303",
+    "customer_id": "CUST00184",
+    "account_type": "Savings",
+    "balance": 270492.59,
+    "opened_date": "2025-03-05",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00304",
+    "customer_id": "CUST00135",
+    "account_type": "Savings",
+    "balance": 142992.04,
+    "opened_date": "2021-09-17",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00305",
+    "customer_id": "CUST00016",
+    "account_type": "Loan",
+    "balance": 121070.94,
+    "opened_date": "2024-08-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00306",
+    "customer_id": "CUST00099",
+    "account_type": "Loan",
+    "balance": 38016.31,
+    "opened_date": "2023-04-18",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00307",
+    "customer_id": "CUST00085",
+    "account_type": "Savings",
+    "balance": 137292.79,
+    "opened_date": "2023-10-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00308",
+    "customer_id": "CUST00123",
+    "account_type": "Loan",
+    "balance": 176196.58,
+    "opened_date": "2022-01-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00309",
+    "customer_id": "CUST00011",
+    "account_type": "Savings",
+    "balance": 51644.34,
+    "opened_date": "2023-11-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00310",
+    "customer_id": "CUST00082",
+    "account_type": "Fixed Deposit",
+    "balance": 55083.93,
+    "opened_date": "2024-06-09",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00311",
+    "customer_id": "CUST00116",
+    "account_type": "Savings",
+    "balance": 45696.12,
+    "opened_date": "2026-06-10",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00312",
+    "customer_id": "CUST00010",
+    "account_type": "Fixed Deposit",
+    "balance": 395175.88,
+    "opened_date": "2026-01-20",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00313",
+    "customer_id": "CUST00104",
+    "account_type": "Current",
+    "balance": 241918.05,
+    "opened_date": "2022-07-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00314",
+    "customer_id": "CUST00024",
+    "account_type": "Fixed Deposit",
+    "balance": 212204.2,
+    "opened_date": "2025-02-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00315",
+    "customer_id": "CUST00109",
+    "account_type": "Fixed Deposit",
+    "balance": 413318.21,
+    "opened_date": "2024-07-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00316",
+    "customer_id": "CUST00092",
+    "account_type": "Current",
+    "balance": 332031.39,
+    "opened_date": "2021-11-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00317",
+    "customer_id": "CUST00017",
+    "account_type": "Savings",
+    "balance": 359736.64,
+    "opened_date": "2023-02-12",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00318",
+    "customer_id": "CUST00086",
+    "account_type": "Current",
+    "balance": 187524.49,
+    "opened_date": "2024-10-09",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00319",
+    "customer_id": "CUST00165",
+    "account_type": "Loan",
+    "balance": 211048.81,
+    "opened_date": "2024-01-29",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00320",
+    "customer_id": "CUST00039",
+    "account_type": "Current",
+    "balance": 182436.54,
+    "opened_date": "2024-04-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00321",
+    "customer_id": "CUST00064",
+    "account_type": "Current",
+    "balance": 141216.1,
+    "opened_date": "2025-12-03",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00322",
+    "customer_id": "CUST00169",
+    "account_type": "Fixed Deposit",
+    "balance": 452720.23,
+    "opened_date": "2022-12-09",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00323",
+    "customer_id": "CUST00086",
+    "account_type": "Savings",
+    "balance": 340691.59,
+    "opened_date": "2023-12-09",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00324",
+    "customer_id": "CUST00069",
+    "account_type": "Fixed Deposit",
+    "balance": 274071.7,
+    "opened_date": "2022-10-08",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00325",
+    "customer_id": "CUST09895",
+    "account_type": "Current",
+    "balance": 3329.39,
+    "opened_date": "2022-07-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00326",
+    "customer_id": "CUST00088",
+    "account_type": "Fixed Deposit",
+    "balance": 89466.88,
+    "opened_date": "2025-05-10",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00327",
+    "customer_id": "CUST00111",
+    "account_type": "Current",
+    "balance": 127597.63,
+    "opened_date": "2024-05-30",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00328",
+    "customer_id": "CUST00095",
+    "account_type": "Savings",
+    "balance": 82386.8,
+    "opened_date": "2021-12-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00329",
+    "customer_id": "CUST00133",
+    "account_type": "Loan",
+    "balance": 213291.9,
+    "opened_date": "2023-05-09",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00330",
+    "customer_id": "CUST00002",
+    "account_type": "Fixed Deposit",
+    "balance": 409110.4,
+    "opened_date": "2024-03-02",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00331",
+    "customer_id": "CUST00002",
+    "account_type": "Fixed Deposit",
+    "balance": 62618.32,
+    "opened_date": "2024-01-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00332",
+    "customer_id": "CUST00003",
+    "account_type": "Current",
+    "balance": 277829.39,
+    "opened_date": "2021-12-12",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00333",
+    "customer_id": "CUST00043",
+    "account_type": "Fixed Deposit",
+    "balance": 234624.44,
+    "opened_date": "2026-07-14",
+    "status": "dormant"
+  },
+  {
+    "account_id": "ACC00334",
+    "customer_id": "CUST00194",
+    "account_type": "Loan",
+    "balance": 70190.26,
+    "opened_date": "2025-04-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00335",
+    "customer_id": "CUST00188",
+    "account_type": "Fixed Deposit",
+    "balance": 99289.92,
+    "opened_date": "2025-02-16",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00336",
+    "customer_id": "CUST09929",
+    "account_type": "Savings",
+    "balance": 73298.79,
+    "opened_date": "2022-03-31",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00337",
+    "customer_id": "CUST00037",
+    "account_type": "Loan",
+    "balance": 70492.06,
+    "opened_date": "2025-09-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00338",
+    "customer_id": "CUST00075",
+    "account_type": "Savings",
+    "balance": 174464.5,
+    "opened_date": "2025-10-29",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00339",
+    "customer_id": "CUST00178",
+    "account_type": "Fixed Deposit",
+    "balance": 47058.44,
+    "opened_date": "2022-04-06",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00340",
+    "customer_id": "CUST00183",
+    "account_type": "Savings",
+    "balance": 338960.07,
+    "opened_date": "2026-02-04",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00341",
+    "customer_id": "CUST00122",
+    "account_type": "Loan",
+    "balance": 354917.36,
+    "opened_date": "2022-10-14",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00342",
+    "customer_id": "CUST00198",
+    "account_type": "Fixed Deposit",
+    "balance": 203419.15,
+    "opened_date": "2023-11-28",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00343",
+    "customer_id": "CUST00157",
+    "account_type": "Fixed Deposit",
+    "balance": 262055.19,
+    "opened_date": "2026-04-15",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00344",
+    "customer_id": "CUST00074",
+    "account_type": "Savings",
+    "balance": 8830.95,
+    "opened_date": "2026-08-01",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00345",
+    "customer_id": "CUST00039",
+    "account_type": "Loan",
+    "balance": 472493.72,
+    "opened_date": "2026-05-11",
+    "status": "closed"
+  },
+  {
+    "account_id": "ACC00346",
+    "customer_id": "CUST00098",
+    "account_type": "Loan",
+    "balance": 98218.7,
+    "opened_date": "2022-01-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00347",
+    "customer_id": "CUST00052",
+    "account_type": "Current",
+    "balance": 63679.35,
+    "opened_date": "2026-05-11",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00348",
+    "customer_id": "CUST00020",
+    "account_type": "Current",
+    "balance": 492038.76,
+    "opened_date": "2026-04-23",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00349",
+    "customer_id": "CUST09709",
+    "account_type": "Loan",
+    "balance": 239172.55,
+    "opened_date": "2021-09-24",
+    "status": "active"
+  },
+  {
+    "account_id": "ACC00350",
+    "customer_id": "CUST00013",
+    "account_type": "Loan",
+    "balance": 246471.6,
+    "opened_date": "2025-02-11",
+    "status": "active"
+  }
+]
