@@ -45,14 +45,30 @@ banking_etl/
 
 ## Setup
 
+## Setup
+
+### 0. Install dependencies
+
 ```bash
 python -m venv venv
 venv\Scripts\activate          # Windows
-source venv/bin/activate       # Mac/Linux
+# source venv/bin/activate     # Mac/Linux (use this line instead)
 pip install -r requirements.txt
 ```
 
-Create a `.env` file (not committed — see `.gitignore`):
+### 1. Create the database and tables
+
+Run `sql/schema.sql` in MySQL as an admin user (for example root). It creates the `banking_etl` database and the three tables.
+
+### 2. Create a scoped service user (not root)
+
+```sql
+CREATE USER 'banking_etl_svc'@'localhost' IDENTIFIED BY 'your_password';
+GRANT SELECT, INSERT, UPDATE, DELETE ON banking_etl.* TO 'banking_etl_svc'@'localhost';
+```
+
+### 3. Create a `.env` file (not committed, see `.gitignore`)
+
 ```
 DB_HOST=localhost
 DB_PORT=3306
@@ -60,8 +76,6 @@ DB_USER=banking_etl_svc
 DB_PASSWORD=your_password
 DB_NAME=banking_etl
 ```
-
-Create the MySQL database and a scoped service user (not root) with `CREATE`/`SELECT`/`INSERT`/`UPDATE`/`DELETE` on that database only.
 
 ## Running the pipeline
 
